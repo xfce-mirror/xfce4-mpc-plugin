@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:07+0200\n"
+"POT-Creation-Date: 2026-10-30 01:01+0100\n"
 "PO-Revision-Date: 2013-07-03 19:07+0000\n"
 "Last-Translator: Саша Петровић <salepetronije@gmail.com>, 2012-2013,2015,2017,2019,2024\n"
 "Language-Team: Serbian (http://app.transifex.com/xfce/xfce-panel-plugins/language/sr/)\n"
@@ -24,142 +24,146 @@ msgstr ""
 msgid "... not connected?"
 msgstr "... није повезан?"
 
-#: panel-plugin/xfce4-mpc-plugin.c:129 panel-plugin/xfce4-mpc-plugin.c:216
-#: panel-plugin/xfce4-mpc-plugin.c:900
+#: panel-plugin/xfce4-mpc-plugin.c:127 panel-plugin/xfce4-mpc-plugin.c:214
+#: panel-plugin/xfce4-mpc-plugin.c:955
 msgid "Launch"
 msgstr "Покрени"
 
-#: panel-plugin/xfce4-mpc-plugin.c:276
+#: panel-plugin/xfce4-mpc-plugin.c:274
 msgid "Mpd Client Plugin"
-msgstr "Прикључак корисника МПД-а"
+msgstr "Прикључак странке МПД-а"
 
-#: panel-plugin/xfce4-mpc-plugin.c:279
+#: panel-plugin/xfce4-mpc-plugin.c:277
 msgid "_Close"
 msgstr "_Затвори"
 
-#: panel-plugin/xfce4-mpc-plugin.c:282
+#: panel-plugin/xfce4-mpc-plugin.c:280
 msgid "Properties"
 msgstr "Својства"
 
-#: panel-plugin/xfce4-mpc-plugin.c:298
+#: panel-plugin/xfce4-mpc-plugin.c:296
 msgid "Host: "
 msgstr "Домаћин: "
 
-#: panel-plugin/xfce4-mpc-plugin.c:308
+#: panel-plugin/xfce4-mpc-plugin.c:306
 msgid "Port: "
 msgstr "Прикључник: "
 
-#: panel-plugin/xfce4-mpc-plugin.c:318
+#: panel-plugin/xfce4-mpc-plugin.c:316
 msgid "Password: "
 msgstr "Лозинка: "
 
-#: panel-plugin/xfce4-mpc-plugin.c:328
+#: panel-plugin/xfce4-mpc-plugin.c:326
 msgid "MPD Client: "
 msgstr "Странка МПД-а: "
 
-#: panel-plugin/xfce4-mpc-plugin.c:337
+#: panel-plugin/xfce4-mpc-plugin.c:335
 msgid "Streaming Client: "
 msgstr "Странка преузимања тока: "
 
-#: panel-plugin/xfce4-mpc-plugin.c:346
+#: panel-plugin/xfce4-mpc-plugin.c:344
 msgid "Tooltip Format: "
 msgstr "Облик напомена: "
 
-#: panel-plugin/xfce4-mpc-plugin.c:355
+#: panel-plugin/xfce4-mpc-plugin.c:353
 msgid "Playlist Format: "
 msgstr "Облик списка за извођење: "
 
-#: panel-plugin/xfce4-mpc-plugin.c:364
+#: panel-plugin/xfce4-mpc-plugin.c:362
 msgid "Show _frame"
 msgstr "Прикажи _оквир"
 
-#: panel-plugin/xfce4-mpc-plugin.c:376
+#: panel-plugin/xfce4-mpc-plugin.c:374
 msgid "Hostname or IP address"
 msgstr "Домаћин или адреса ИП-а"
 
-#: panel-plugin/xfce4-mpc-plugin.c:377
+#: panel-plugin/xfce4-mpc-plugin.c:375
 msgid "Graphical MPD Client to launch in plugin context menu"
 msgstr "Сликовни корисник МПД-а за покретање у приручном изборнику прикључка"
 
-#: panel-plugin/xfce4-mpc-plugin.c:378
+#: panel-plugin/xfce4-mpc-plugin.c:376
 msgid "Command with url to stream MPD HTTP output"
 msgstr "Наредба са адресом за пријем излаза тока МПД ХТТП"
 
-#: panel-plugin/xfce4-mpc-plugin.c:379
+#: panel-plugin/xfce4-mpc-plugin.c:377
 msgid "Variables: %artist%, %album%, %file%, %track% and %title%"
 msgstr "Променљиве: %artist%, %album%, %file%, %track% и %title%"
 
-#: panel-plugin/xfce4-mpc-plugin.c:380
+#: panel-plugin/xfce4-mpc-plugin.c:378
 msgid ""
 "Variables: %vol%, %status%, %newline%, %artist%, %album%, %file%, %track% "
 "and %title%"
 msgstr "Променљиве: %vol%, %status%, %newline%, %artist%, %album%, %file%, %track% и %title%"
 
-#: panel-plugin/xfce4-mpc-plugin.c:413
+#: panel-plugin/xfce4-mpc-plugin.c:411
 msgid "Execution error"
 msgstr "Грешка при извршавању"
 
-#: panel-plugin/xfce4-mpc-plugin.c:546
+#: panel-plugin/xfce4-mpc-plugin.c:544
 msgid "Unknown Artist"
 msgstr "Непознати извођач"
 
-#: panel-plugin/xfce4-mpc-plugin.c:550
+#: panel-plugin/xfce4-mpc-plugin.c:548
 msgid "Unknown Album"
 msgstr "Непознати албум"
 
-#: panel-plugin/xfce4-mpc-plugin.c:554
+#: panel-plugin/xfce4-mpc-plugin.c:552
 msgid "Unknown Title"
 msgstr "Непознати наслов"
 
-#: panel-plugin/xfce4-mpc-plugin.c:558
+#: panel-plugin/xfce4-mpc-plugin.c:556
 msgid "Unknown Track"
 msgstr "Непозната трака"
 
-#: panel-plugin/xfce4-mpc-plugin.c:562
+#: panel-plugin/xfce4-mpc-plugin.c:560
 msgid "Unknown File"
 msgstr "Непозната датотека"
 
-#: panel-plugin/xfce4-mpc-plugin.c:593
+#: panel-plugin/xfce4-mpc-plugin.c:591
 msgid "Playing"
 msgstr "Извођење"
 
-#: panel-plugin/xfce4-mpc-plugin.c:596
+#: panel-plugin/xfce4-mpc-plugin.c:594
 msgid "Paused"
 msgstr "Застанак"
 
-#: panel-plugin/xfce4-mpc-plugin.c:599
+#: panel-plugin/xfce4-mpc-plugin.c:597
 msgid "Stopped"
 msgstr "Заустављено"
+
+#: panel-plugin/xfce4-mpc-plugin.c:607
+msgid "Failed to get song info?"
+msgstr "Неуспешно добављање података о песми?"
 
 #: panel-plugin/xfce4-mpc-plugin.c:665
 msgid "Mpd playlist"
 msgstr "Списак за извођење МПД-а"
 
-#: panel-plugin/xfce4-mpc-plugin.c:894
+#: panel-plugin/xfce4-mpc-plugin.c:949
 msgid "Random"
 msgstr "Насумично"
 
-#: panel-plugin/xfce4-mpc-plugin.c:896
+#: panel-plugin/xfce4-mpc-plugin.c:951
 msgid "Repeat"
 msgstr "Понови"
 
-#: panel-plugin/xfce4-mpc-plugin.c:898
+#: panel-plugin/xfce4-mpc-plugin.c:953
 msgid "Stream"
 msgstr "Теци"
 
-#: panel-plugin/xfce4-mpc-plugin.c:902
+#: panel-plugin/xfce4-mpc-plugin.c:957
 msgid "Single"
 msgstr "Појединачно"
 
-#: panel-plugin/xfce4-mpc-plugin.c:905
+#: panel-plugin/xfce4-mpc-plugin.c:960
 msgid "<b><i>Commands</i></b>"
 msgstr "<b><i>Наредбе</i></b>"
 
-#: panel-plugin/xfce4-mpc-plugin.c:911
+#: panel-plugin/xfce4-mpc-plugin.c:966
 msgid "<b><i>Outputs</i></b>"
 msgstr "<b><i>Излази</i></b>"
 
-#: panel-plugin/xfce4-mpc-plugin.c:931
+#: panel-plugin/xfce4-mpc-plugin.c:986
 msgid "A simple panel-plugin client for Music Player Daemon"
 msgstr "Једноставан прикључак полице за странку Домара пуштања музике"
 
