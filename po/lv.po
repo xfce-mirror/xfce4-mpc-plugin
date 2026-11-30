@@ -117,7 +117,7 @@ msgstr "Nezināms celiņš"
 
 #: panel-plugin/xfce4-mpc-plugin.c:560
 msgid "Unknown File"
-msgstr "Nezināms fails"
+msgstr "Nezināma datne"
 
 #: panel-plugin/xfce4-mpc-plugin.c:591
 msgid "Playing"
