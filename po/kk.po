@@ -25,11 +25,11 @@ msgstr "... қосылмаған ба?"
 #: panel-plugin/xfce4-mpc-plugin.c:127 panel-plugin/xfce4-mpc-plugin.c:214
 #: panel-plugin/xfce4-mpc-plugin.c:955
 msgid "Launch"
-msgstr "Жөнелту"
+msgstr "Іске қосу"
 
 #: panel-plugin/xfce4-mpc-plugin.c:274
 msgid "Mpd Client Plugin"
-msgstr "Mpd клиент плагині"
+msgstr "MPD клиентінің плагині"
 
 #: panel-plugin/xfce4-mpc-plugin.c:277
 msgid "_Close"
@@ -57,11 +57,11 @@ msgstr "MPD клиенті: "
 
 #: panel-plugin/xfce4-mpc-plugin.c:335
 msgid "Streaming Client: "
-msgstr "Стриминг клиенті: "
+msgstr "Ағындық ойнату клиенті: "
 
 #: panel-plugin/xfce4-mpc-plugin.c:344
 msgid "Tooltip Format: "
-msgstr "Қалқымалы көмек пішімі: "
+msgstr "Қалқымалы кеңес пішімі: "
 
 #: panel-plugin/xfce4-mpc-plugin.c:353
 msgid "Playlist Format: "
@@ -77,11 +77,11 @@ msgstr "Хост аты немесе IP адресі"
 
 #: panel-plugin/xfce4-mpc-plugin.c:375
 msgid "Graphical MPD Client to launch in plugin context menu"
-msgstr "Плагин контекстік мәзірінде жөнелтілетін графикалық MPD клиенті"
+msgstr "Плагиннің контекстік мәзірінен іске қосылатын графикалық MPD клиенті"
 
 #: panel-plugin/xfce4-mpc-plugin.c:376
 msgid "Command with url to stream MPD HTTP output"
-msgstr "MPD HTTP шығысын стримдеуге арналған url-і бар команда"
+msgstr "MPD HTTP шығысын ағынмен ойнатуға арналған URL адресі бар команда"
 
 #: panel-plugin/xfce4-mpc-plugin.c:377
 msgid "Variables: %artist%, %album%, %file%, %track% and %title%"
@@ -95,7 +95,7 @@ msgstr "Айнымалылар: %vol%, %status%, %newline%, %artist%, %album%, %
 
 #: panel-plugin/xfce4-mpc-plugin.c:411
 msgid "Execution error"
-msgstr "Орындалу қатесі"
+msgstr "Орындау қатесі"
 
 #: panel-plugin/xfce4-mpc-plugin.c:544
 msgid "Unknown Artist"
@@ -131,11 +131,11 @@ msgstr "Тоқтатылған"
 
 #: panel-plugin/xfce4-mpc-plugin.c:607
 msgid "Failed to get song info?"
-msgstr "Өлең ақпаратын алу сәтсіз аяқталды ма?"
+msgstr "Ән туралы ақпаратты алу сәтсіз аяқталды ма?"
 
 #: panel-plugin/xfce4-mpc-plugin.c:665
 msgid "Mpd playlist"
-msgstr "Mpd ойнату тізімі"
+msgstr "MPD ойнату тізімі"
 
 #: panel-plugin/xfce4-mpc-plugin.c:949
 msgid "Random"
@@ -147,11 +147,11 @@ msgstr "Қайталау"
 
 #: panel-plugin/xfce4-mpc-plugin.c:953
 msgid "Stream"
-msgstr "Стрим"
+msgstr "Ағын"
 
 #: panel-plugin/xfce4-mpc-plugin.c:957
 msgid "Single"
-msgstr "Жалғыз"
+msgstr "Бір ән режимі"
 
 #: panel-plugin/xfce4-mpc-plugin.c:960
 msgid "<b><i>Commands</i></b>"
@@ -163,12 +163,12 @@ msgstr "<b><i>Шығыстар</i></b>"
 
 #: panel-plugin/xfce4-mpc-plugin.c:986
 msgid "A simple panel-plugin client for Music Player Daemon"
-msgstr "Music Player Daemon үшін қарапайым панель-плагин клиенті"
+msgstr "Music Player Daemon қызметіне арналған қарапайым клиент плагині"
 
 #: panel-plugin/xfce4-mpc-plugin.desktop.in:5
 msgid "MPD Client Plugin"
-msgstr "MPD клиент плагині"
+msgstr "MPD клиентінің плагині"
 
 #: panel-plugin/xfce4-mpc-plugin.desktop.in:6
 msgid "A client for MPD, The Music Player Daemon"
-msgstr "MPD, Music Player Daemon үшін клиент"
+msgstr "MPD (Music Player Daemon) қызметіне арналған клиент"
